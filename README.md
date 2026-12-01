@@ -1,5 +1,7 @@
 # Hearth
 
+[![Floxum code review](https://floxum.com/extension/ernestdefoe/hearth/badge/review)](https://floxum.com/extension/ernestdefoe/hearth#code-review)
+
 A warm, cozy theme for small hobby communities on **Flarum 2**: bakers, knitters, gardeners, model-railway clubs. Paper tones, Young Serif headings over Nunito, pill navigation, rounded cards, chat-bubble posts, drawn illustrations, and an amber-lit **Evening** mode for dark.
 
 Hearth keeps Flarum's own page structure. It changes how the forum looks, not where things are, so extensions keep working.
