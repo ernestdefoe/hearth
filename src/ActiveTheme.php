@@ -35,7 +35,7 @@ class ActiveTheme
 {
     private const ID = 'ernestdefoe-hearth';
 
-    private const REGISTRY = 'Ernestdefoe\\Wardrobe\\ThemeRegistry';
+    private const REGISTRY = 'ErnestDefoe\\Wardrobe\\ThemeRegistry';
 
     /** Decided for the forum page being rendered by this request, if any. */
     private ?bool $page = null;

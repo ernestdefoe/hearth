@@ -22,6 +22,9 @@
         "php": "^8.3",
         "flarum/core": "^2.0"
     },
+    "conflict": {
+        "ernestdefoe/wardrobe": "<1.1.7"
+    },
     "suggest": {
         "flarum/tags": "Tags become the coloured pantry in the sidebar and the shelf of jars on the Tags page.",
         "ernestdefoe/homecoming": "Hearth uses Homecoming's welcome strip instead of its own welcome card when it is enabled.",
