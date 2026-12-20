@@ -176,7 +176,10 @@ html:not(#x-hi) .Hero.DiscussionHero {
 // The bubble itself.
 .HearthPost .Post-body {
   background: var(--hearth-card);
-  border-radius: 6px 22px 22px 22px;
+  border-start-start-radius: 6px;
+  border-start-end-radius: 22px;
+  border-end-end-radius: 22px;
+  border-end-start-radius: 22px;
   padding: 16px 22px;
   box-shadow: var(--hearth-shadow);
   font-size: 16px;
@@ -202,7 +205,8 @@ html:not(#x-hi) .Hero.DiscussionHero {
 .HearthPost .Post-body blockquote {
   position: relative;
   margin: 4px 0 12px;
-  padding: 12px 16px 12px 40px;
+  padding-block: 12px;
+  padding-inline: 40px 16px;
   background: var(--hearth-quote);
   border: 0;
   border-radius: 14px;
@@ -222,7 +226,8 @@ html:not(#x-hi) .Hero.DiscussionHero {
   // Nested quotes step in a little, not a fresh panel each time.
   blockquote {
     background: transparent;
-    padding: 0 0 0 14px;
+    padding-block: 0;
+    padding-inline: 14px 0;
     margin: 8px 0;
     border-inline-start: 2px solid var(--hearth-dash);
     border-radius: 0;
@@ -356,9 +361,9 @@ html:not(#x-hi) .Hero.DiscussionHero {
       order: 1;
     }
     .PostUser-badges {
-      float: right;
-      margin-left: 0;
-      margin-right: calc(~'5px - var(--avatar-column-width)');
+      float: inline-end;
+      margin-inline-start: 0;
+      margin-inline-end: calc(~'5px - var(--avatar-column-width)');
     }
     .Post-header > ul,
     .Post-footer,
@@ -366,11 +371,14 @@ html:not(#x-hi) .Hero.DiscussionHero {
       text-align: end;
     }
     .Post-header > ul > li {
-      margin-right: 0;
-      margin-left: 10px;
+      margin-inline-end: 0;
+      margin-inline-start: 10px;
     }
     .Post-body {
-      border-radius: 22px 6px 22px 22px;
+      border-start-start-radius: 22px;
+      border-start-end-radius: 6px;
+      border-end-end-radius: 22px;
+      border-end-start-radius: 22px;
     }
     &.HearthPost--cont .Post-body {
       border-radius: 22px;
@@ -411,7 +419,10 @@ html:not(#x-hi) .Hero.DiscussionHero {
 
 .ReplyPlaceholder {
   border: 2px dashed var(--hearth-dash);
-  border-radius: 6px 22px 22px 22px;
+  border-start-start-radius: 6px;
+  border-start-end-radius: 22px;
+  border-end-end-radius: 22px;
+  border-end-start-radius: 22px;
   background: var(--hearth-card);
   font-weight: 700;
   color: var(--hearth-muted);

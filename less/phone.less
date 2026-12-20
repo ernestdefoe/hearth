@@ -39,7 +39,7 @@
   }
   // Core pins the counts top-right on phones; the title keeps clear of them.
   .DiscussionListItem-main {
-    padding-right: 64px;
+    padding-inline-end: 64px;
   }
   // The sidebar is a dropdown up top on phones: House rules would sit above
   // everything. It stays on tablets and up, and in any widget slot.
@@ -99,7 +99,10 @@
     text-align: end;
   }
   .HearthPost--mine .Post-body {
-    border-radius: 22px 6px 22px 22px;
+    border-start-start-radius: 22px;
+    border-start-end-radius: 6px;
+    border-end-end-radius: 22px;
+    border-end-start-radius: 22px;
   }
   // Phones show the actions all the time (no hover), so they go back in
   // the flow under the bubble instead of riding on its corner over the text.

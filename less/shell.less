@@ -111,10 +111,16 @@ h3,
   font-weight: 800;
 }
 .ButtonGroup > .Button:first-child:not(:last-child) {
-  border-radius: 999px 0 0 999px;
+  border-start-start-radius: 999px;
+  border-start-end-radius: 0;
+  border-end-end-radius: 0;
+  border-end-start-radius: 999px;
 }
 .ButtonGroup > .Button:last-child:not(:first-child) {
-  border-radius: 0 999px 999px 0;
+  border-start-start-radius: 0;
+  border-start-end-radius: 999px;
+  border-end-end-radius: 999px;
+  border-end-start-radius: 0;
 }
 .Button--icon.Button--flat,
 .Button--icon {

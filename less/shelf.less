@@ -26,8 +26,8 @@
   &::after {
     content: '';
     position: absolute;
-    left: 0;
-    right: 0;
+    inset-inline-start: 0;
+    inset-inline-end: 0;
     bottom: 0;
     height: 12px;
     background: linear-gradient(#C9945F, #A8743F);
@@ -40,10 +40,16 @@
 // The ends of each row get rounded ends (the first and last in a row are not
 // known to CSS, so every plank stretch rounds a little and they still meet).
 .HearthShelf-item:first-child::after {
-  border-radius: 6px 0 0 6px;
+  border-start-start-radius: 6px;
+  border-start-end-radius: 0;
+  border-end-end-radius: 0;
+  border-end-start-radius: 6px;
 }
 .HearthShelf-item:last-child::after {
-  border-radius: 0 6px 6px 0;
+  border-start-start-radius: 0;
+  border-start-end-radius: 6px;
+  border-end-end-radius: 6px;
+  border-end-start-radius: 0;
 }
 
 html:not(#x-hi) .HearthShelf-jar {
